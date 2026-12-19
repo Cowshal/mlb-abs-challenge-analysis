@@ -572,7 +572,7 @@
       "threshold": null,
       "tol": 0.12,
       "unit": "in",
-      "value": 2.7742766588899848,
+      "value": 2.7742742712871236,
       "why_tol": "sigma-by-role bar chart; ~0.1 in bar resolution"
     },
     "sigma_fld_in": {
@@ -599,7 +599,7 @@
       "threshold": null,
       "tol": 4,
       "unit": "pp",
-      "value": 27.844480865401465,
+      "value": 27.844418766738144,
       "why_tol": "a ratio of two fitted sigmas, stated as '~28%'; noisier than either input"
     },
     "stephenson_pct_rank": {
@@ -689,6 +689,6 @@
       "why_tol": "FROZEN artifact (zone_sigma_refit.py is not re-run daily); value does not move between refreshes, so tol stays tight"
     }
   },
-  "generated_at": "2026-12-18T20:01:44.975679+00:00",
+  "generated_at": "2026-12-19T19:30:24.294053+00:00",
   "n_figures": 55
 }
