@@ -110,7 +110,7 @@
       "threshold": null,
       "tol": 0.3,
       "unit": "pp",
-      "value": 99.7537179122857,
+      "value": 99.75369458128078,
       "why_tol": "precise-looking text; a reader will not spot 99.8 vs 99.9"
     },
     "decision_gap_runs_per_season": {
@@ -281,7 +281,7 @@
       "threshold": null,
       "tol": 2.0,
       "unit": "pp",
-      "value": 34.327934072179595,
+      "value": 34.33118605532399,
       "why_tol": "text"
     },
     "obs_challenges_per_game": {
@@ -689,6 +689,6 @@
       "why_tol": "FROZEN artifact (zone_sigma_refit.py is not re-run daily); value does not move between refreshes, so tol stays tight"
     }
   },
-  "generated_at": "2026-12-19T19:30:24.294053+00:00",
+  "generated_at": "2026-12-20T19:36:28.845871+00:00",
   "n_figures": 55
 }
