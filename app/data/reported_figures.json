@@ -689,6 +689,6 @@
       "why_tol": "FROZEN artifact (zone_sigma_refit.py is not re-run daily); value does not move between refreshes, so tol stays tight"
     }
   },
-  "generated_at": "2026-12-30T21:32:20.885389+00:00",
+  "generated_at": "2026-12-31T21:34:43.416757+00:00",
   "n_figures": 55
 }
